@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FocusLoop — Pomodoro Timer</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header class="app-header">
+      <h1>Focus<span>Loop</span></h1>
+      <p class="subtitle">Work in sharp, timed bursts</p>
+    </header>
+
+    <div class="mode-tabs">
+      <button class="mode-btn active" data-mode="focus" data-minutes="25">Focus</button>
+      <button class="mode-btn" data-mode="short" data-minutes="5">Short Break</button>
+      <button class="mode-btn" data-mode="long" data-minutes="15">Long Break</button>
+    </div>
+
+    <div class="timer-ring">
+      <svg viewBox="0 0 200 200">
+        <circle class="ring-bg" cx="100" cy="100" r="90"></circle>
+        <circle class="ring-progress" id="ring-progress" cx="100" cy="100" r="90"></circle>
+      </svg>
+      <div class="timer-display" id="timer-display">25:00</div>
+    </div>
+
+    <div class="controls">
+      <button id="start-btn">Start</button>
+      <button id="reset-btn">Reset</button>
+    </div>
+
+    <div class="stats">
+      <span id="session-count">0 sessions completed today</span>
+    </div>
+  </div>
+
+  <audio id="chime" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg" preload="auto"></audio>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
